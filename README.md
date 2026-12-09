@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Dharmi Gadhvi!
+# 👋 Hi, I'm Dharmiba Gadhavi!
 
 ### Computer Engineering Student | Python | SQL | IT Support | Cybersecurity | Cloud Computing
 
